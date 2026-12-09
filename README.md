@@ -1,4 +1,4 @@
-# JARVIS – Embedded Pressure Monitoring System
+#Embedded Pressure Monitoring System
 
 ## Overview
 
